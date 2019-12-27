@@ -1,6 +1,8 @@
 ### Welcome to the MatchSubs4Vids wiki!
 
-MatchSubs4Vids is a lightweithg tool for renaming files after other files, keeping the original extension. Useful in renaming subtitles or movies, one after the other. It also includes a subtitle downloader using the OpenSubtitle.org API integrated using the ASD library.
+"Are you tired to manually rename each subtitle to match the video filename? Those long TV series with 24 episodes... Say no more! :)"
+
+MatchSubs4Vids is a lightweithg .NET windows form tool used mainly for renaming files after other files, keeping the original extension. Useful in renaming subtitles for movies or TV series, one after the other (usually the subtitle after the video). It also includes a subtitle download module by integrating ASD library which uses the OpenSubtitle.org public API.
 
 ## MatchSubs4Vids has:
 - startup parameter "/path <PATH>" in order to automatically load target files by scripts / key-bindings.
